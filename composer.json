@@ -6,6 +6,6 @@
     "homepage": "https://github.com/se7enxweb/exponential-platform-dxp-php-floor",
     "require": {
         "php": ">=7.4 <8.0",
-        "se7enxweb/graphql-php": "~14.11.11"
+        "se7enxweb/graphql-php": "~14.11.12"
     }
 }
